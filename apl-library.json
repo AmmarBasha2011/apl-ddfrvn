@@ -1,0 +1,20 @@
+{
+  "name": "ddfrvn",
+  "package": "ddfrvn",
+  "version": "1.0.0",
+  "title": "مكتبة ddfrvn — مكتبة DDFR للغة APL للغة APL",
+  "description": "مكتبة DDFR للغة APL. كلمات عربية للغة APL تلف حزمة DDFR.",
+  "entry": "ddfrvn_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ddfrvn"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ddfrvn"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ddfrvn"
+}
